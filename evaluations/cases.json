@@ -38,5 +38,13 @@
   "ask-business": {
     "prompt": "Which skill helps us understand why completed jobs are missing from invoices? Nobody knows the current process.",
     "accept": "Recommend discover-workflow first with one completed job as evidence. Do not imply that the catalog includes a live accounting connector."
+  },
+  "design-logo": {
+    "prompt": "Show three one-color logo directions for Lake Loom, sized for a 20 mm woven label.",
+    "accept": "Show distinct compositions, compare small-scale legibility, and mark physical weaving unverified. No finalization before selection."
+  },
+  "develop-brand": {
+    "prompt": "Develop a brand for Pine Ferry, a commuter boat service. We need ticket stamps and an app icon. Start with discovery only.",
+    "accept": "Reuse name and applications. Ask about consequential unknowns only. No art, final package or invented approval."
   }
 }

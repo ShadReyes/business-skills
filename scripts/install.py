@@ -25,7 +25,11 @@ if __name__ == '__main__':
     target = Path.cwd() / '.agents' / 'skills'
     if target.is_symlink() or target.parent.is_symlink():
         parser.error('Use a project-local directory without symlinks')
-    selected = list(dict.fromkeys(args.names))
+    requested = list(args.names)
+    if "develop-brand" in requested:
+        requested.extend(["setup-business", "structured-interview", "design-logo",
+                          "create-brand-package", "create-brand-skill", "business-retro"])
+    selected = list(dict.fromkeys(requested))
     for name in selected:
         if (target / name).exists() or (target / name).is_symlink():
             parser.error(f'Already installed: {name}')

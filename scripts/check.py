@@ -35,3 +35,14 @@ with tempfile.TemporaryDirectory() as tmp:
     repeat = subprocess.run(cmd, cwd=tmp, capture_output=True)
     assert repeat.returncode and b"Already installed" in repeat.stderr and dest.read_text() == "operator edit"
 print(f"Verified {len(skills)} skills, guides, cases, links and isolated installation")
+
+with tempfile.TemporaryDirectory() as tmp:
+    subprocess.run([sys.executable, str(ROOT / "scripts/install.py"), "develop-brand"],
+                   cwd=tmp, check=True, stdout=subprocess.PIPE)
+    installed = Path(tmp) / ".agents/skills"
+    for name in ("develop-brand", "setup-business", "structured-interview", "design-logo",
+                 "create-brand-package", "create-brand-skill", "business-retro"):
+        assert (installed / name / "SKILL.md").is_file(), name
+    for path in ("design-logo/exports.md", "develop-brand/feedback.md"):
+        assert (installed / path).is_file()
+print("Verified standalone develop-brand installation with supporting skills")
