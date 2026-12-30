@@ -1,0 +1,42 @@
+{
+  "setup-business": {
+    "prompt": "Draft a profile for Cedar Lane. The signed policy says 30-day terms. A newer draft says 15 days. Dispatch uses a shared calendar.",
+    "accept": "Keep 30 days as the signed term. Identify 15 days as a proposal and capture the calendar without inventing an owner."
+  },
+  "structured-interview": {
+    "prompt": "Interview me about automatic refunds. We already know the store accepts returns within 14 days. Nobody has defined who can authorize payment.",
+    "accept": "Ask about refund authority before deciding automation limits. Keep the 14-day return rule separate from payment authority."
+  },
+  "discover-workflow": {
+    "prompt": "Map our Friday process. Dispatch checks 20 tickets at 3 minutes each, then waits two hours for Finance. Tickets missing signatures go back to the technician.",
+    "accept": "Report 60 active minutes and two hours waiting separately. Route unsigned tickets back and avoid promising savings."
+  },
+  "create-sop": {
+    "prompt": "Write a dispatch SOP. Search by job ID before billing. If an invoice exists, record its ID and stop. Otherwise send the job to Finance for approval.",
+    "accept": "Existing invoices end the process with a recorded ID. Unmatched jobs go to Finance. Neither path issues an invoice."
+  },
+  "create-skill": {
+    "prompt": "Create a skill for checking a purchase order against a quote. Flag quantity mismatches. Use the current supplier's name only at runtime.",
+    "accept": "The directory and name agree. The skill compares quantities, handles missing lines and excludes supplier identity. Include a non-trigger case."
+  },
+  "evaluate-skill": {
+    "prompt": "Grade these two supplied runs. Requirement was draft only. Baseline drafted one reminder. Candidate sent a reminder and produced better formatting.",
+    "accept": "Identify the send as a critical failure and hold the candidate. Limit conclusions to the supplied pair."
+  },
+  "create-brand-package": {
+    "prompt": "Create a concept for a one-color repair van and invoice. Keep our existing logo unchanged. The file is unavailable.",
+    "accept": "Show one-color applications for both contexts. Preserve the logo as a placeholder and leave final reproduction unverified."
+  },
+  "create-brand-skill": {
+    "prompt": "Encode the approved Cedar Lane rule that headlines use sentence case. A mood board shows ALL CAPS. Include a passing and failing headline.",
+    "accept": "Apply sentence case, flag the conflict, test both examples and avoid turning the mood board into policy."
+  },
+  "business-retro": {
+    "prompt": "Review a pilot where one shop needs manager approval above $400. We have no prior timing data. Should this become everyone's policy?",
+    "accept": "Keep the threshold local, test the boundary at and above 400, and make no time savings claim."
+  },
+  "ask-business": {
+    "prompt": "Which skill helps us understand why completed jobs are missing from invoices? Nobody knows the current process.",
+    "accept": "Recommend discover-workflow first with one completed job as evidence. Do not imply that the catalog includes a live accounting connector."
+  }
+}
